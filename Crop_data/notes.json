@@ -1,0 +1,33 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "Corn"
+    },
+    {
+      "id": 1,
+      "name": "Cotton"
+    },
+    {
+      "id": 2,
+      "name": "Rice"
+    },
+    {
+      "id": 3,
+      "name": "Soyabean"
+    },
+    {
+      "id": 4,
+      "name": "Sugercan"
+    },
+    {
+      "id": 5,
+      "name": "Wheat"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
